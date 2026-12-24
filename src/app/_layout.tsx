@@ -1,18 +1,46 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import { useColorScheme } from 'react-native';
+import "../../LocationTask";
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
-import AppTabs from '@/components/app-tabs';
+import { Stack } from "expo-router";
 
-SplashScreen.preventAutoHideAsync();
-
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
+export default function RootLayout() {
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AnimatedSplashOverlay />
-      <AppTabs />
-    </ThemeProvider>
+    <Stack
+      initialRouteName="index"
+      screenOptions={{
+        headerShown: false,
+        animation: "fade",
+        gestureEnabled: false,
+      }}
+    >
+      {/* Authentication */}
+      <Stack.Screen name="index" />
+      <Stack.Screen name="login" />
+      <Stack.Screen name="register" />
+
+      {/* Driver */}
+      <Stack.Screen name="driver-dashboard" />
+      <Stack.Screen name="bus-tracking" />
+
+      {/* Parent */}
+      <Stack.Screen name="parent-dashboard" />
+      <Stack.Screen name="parent-tracking" />
+      <Stack.Screen name="Child-Add" />
+
+      {/* Admin Dashboard */}
+      <Stack.Screen name="admin-dashboard" />
+      <Stack.Screen name="admin-users" />
+      <Stack.Screen name="admin-children" />
+      <Stack.Screen name="admin-buses" />
+      <Stack.Screen name="admin-trips" />
+      <Stack.Screen name="admin-trip-assignment" />
+      <Stack.Screen name="admin-live-tracking" />
+      <Stack.Screen name="admin-reports" />
+      <Stack.Screen name="admin-settings" />
+
+      {/* Other Screens */}
+      <Stack.Screen name="explore" />
+      <Stack.Screen name="map-test" />
+      <Stack.Screen name="profile" />
+    </Stack>
   );
 }
