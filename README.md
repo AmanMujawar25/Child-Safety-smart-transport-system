@@ -39,7 +39,7 @@ Aman Mujawar
 ## Application Screenshots
 
 ### 1. User Authentication
-![Login Screen](screenshots/login.png)
+![Login Screen](images/loginscreen.jpeg)
 
 ### 2. Admin Dashboard
 ![Admin Dashboard](screenshots/admin-dashboard.png)
