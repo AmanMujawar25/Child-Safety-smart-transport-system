@@ -35,3 +35,20 @@ npx expo start
 
 ## Developer
 Aman Mujawar
+
+## Application Screenshots
+
+### 1. User Authentication
+![Login Screen](screenshots/login.png)
+
+### 2. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### 3. Driver Dashboard
+![Driver Dashboard](screenshots/driver-dashboard.png)
+
+### 4. Parent Dashboard
+![Parent Dashboard](screenshots/parent-dashboard.png)
+
+### 5. Live Bus Tracking
+![Live Tracking](screenshots/live-tracking.png)
